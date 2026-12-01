@@ -1,0 +1,49 @@
+{
+  "method": "GET",
+  "parameters": [
+    {
+      "name": "username",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "用户名",
+      "descriptionEn": "Username",
+      "example": "instagram",
+      "schema": {
+        "type": "string",
+        "description": "用户名/Username",
+        "title": "Username"
+      }
+    },
+    {
+      "name": "user_id",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "用户ID",
+      "descriptionEn": "User ID",
+      "example": "18527",
+      "schema": {
+        "type": "string",
+        "description": "用户ID/User ID",
+        "title": "User Id"
+      }
+    },
+    {
+      "name": "pagination_token",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "分页token",
+      "descriptionEn": "Pagination token",
+      "example": "",
+      "schema": {
+        "type": "string",
+        "description": "分页token/Pagination token",
+        "title": "Pagination Token"
+      }
+    }
+  ],
+  "requestBodyRequired": false,
+  "requestBodySchema": null
+}
